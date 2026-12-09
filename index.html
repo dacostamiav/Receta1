@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Receta Italiana</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
+
+
+<link rel="stylesheet" href="./css/estilos.css">
+<meta name="viewport" content="width=device">
+
+
+
+
+  </head>
+  <body>
+<header>
+  <img class="logo" src="./imagen/logo.png" alt="">
+
+<div class="intro">
+
+
+  <h1 class="h1.1">Receta de La Famosa Pasta Burrata con Salchicha y Brócoli</h1>
+  <br>
+
+</div>
+
+<img class="logo" src="./imagen/logo.png" alt="">
+
+</header>
+
+<div class="bandera-italiana">
+    <div class="verde"></div>
+    <div class="blanco"></div>
+    <div class="rojo"></div>
+</div>
+
+<nav class="navv row g-2">
+
+    <div class="col-6 col-md-3 nav-col">
+        <button id="botonModo" onclick="cambiarModo()">
+            🌙 Modo oscuro
+        </button>
+    </div>
+
+    <div class="col-6 col-md-3 nav-col">
+        <a href="#historia"><button class="nav">Historia</button></a>
+    </div>
+
+    <div class="col-6 col-md-3 nav-col">
+        <a href="#video"><button class="nav">Tutorial</button></a>
+    </div>
+
+    <div class="col-6 col-md-3 nav-col">
+        <a href="#ingredientes"><button class="nav">Ingredientes</button></a>
+    </div>
+
+    <div class="col-6 col-md-3 nav-col">
+        <a href="#preparación"><button class="nav">Preparación</button></a>
+    </div>
+
+    <div class="col-6 col-md-3 nav-col">
+        <a href="#conservación"><button class="nav">Conservación</button></a>
+    </div>
+
+    <div class="col-6 col-md-3 nav-col">
+        <a href="#recetas"><button class="nav">Más Recetas</button></a>
+    </div>
+
+    <div class="col-6 col-md-3 nav-col">
+        <a href="#contacto"><button class="nav">Contacto</button></a>
+    </div>
+
+</nav>
+<br>
+
+
+
+<br>
+
+
+
+
+<br>
+<div class="imagenes">
+  <img class="pasta" src="./imagen/pastita1.png" alt="Imagen no disponile">
+  <img class="pasta" src="./imagen/pastita2.png" alt="">
+</div>
+<br>
+<br>
+
+<main>
+
+
+
+<div class="contenedor-historia">
+
+
+<section class="historia" id="historia">
+
+
+
+<div class="texto-historia">
+
+
+
+<h1>El Legado de Apulia: Historia de la Pasta con Salchicha, Brócoli y Burrata</h1>
+
+
+<p>La historia de este plato es el reflejo de la evolución de la cocina italiana: un viaje en el tiempo que transforma la humilde cocina campesina del sur en una experiencia gourmet contemporánea. Su alma pertenece por completo a la región de Apulia (Puglia), el fértil "tacón" de la bota italiana.</p>
+
+
+
+<p>Durante siglos, los agricultores de Apulia practicaron la cucina povera (cocina humilde), una filosofía culinaria basada en el máximo aprovechamiento de los ingredientes locales de temporada. De esta tradición nació la combinación de pasta corta —tradicionalmente orecchiette u "orejitas"— con carne de salchicha de cerdo desmenuzada y brotes verdes, que originalmente eran cime di rapa (brotes de nabo), una verdura de notas amargas muy abundante en la zona de Bari. Este plato rústico aportaba la energía necesaria para las largas jornadas de trabajo en el campo.</p>
+
+<p>A unos kilómetros de distancia, en la ciudad de Andria, el invierno de 1956 trajo una nevada histórica que incomunicó las granjas de la zona. Ante la imposibilidad de transportar la leche y el riesgo de que se echara a perder, el quesero Lorenzo Bianchino tuvo una idea brillante: utilizó una capa de mozzarella para crear un saco y lo rellenó con una mezcla de crema de leche fresca y tiras de queso deshilachadas. Así nació la burrata, un manjar cremoso concebido originalmente para evitar el desperdicio.</p>
+<p>Aunque durante décadas la burrata se consumió estrictamente fresca y por separado, la gastronomía italiana de finales del siglo XX y principios del XXI comenzó a experimentar con texturas y temperaturas. Fue entonces cuando los chefs unieron el clásico plato caliente de pasta, salchicha y brócoli con una pieza de burrata fresca colocada justo antes de servir.</p>
+
+<p>Al romper el saco de mozzarella sobre el plato humeante, el interior cremoso (stracciatella) se funde de inmediato con la grasa crujiente de la salchicha
+ y el toque amargo del brócoli. El resultado es un equilibrio perfecto entre la potencia del campo, la frescura de la leche y la calidez de la pasta italiana.</p>
+<br>
+
+</div>
+</section>
+
+
+    <div class="lado-derecho">
+
+
+
+<aside class="datos">
+<img class="burrata" src="./imagen/burrata.jpg" alt="">
+<h2>Datos clave</h2>
+
+      <p><strong>Región:</strong> Apulia</p>
+
+      <p><strong>Origen:</strong> Italia</p>
+
+      <p><strong>Tiempo:</strong> 45 minutos</p>
+
+      <p><strong>Porciones:</strong> 4 personas</p>
+
+      <p><strong>Dificultad:</strong> Media</p>
+
+</aside>
+
+
+
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-autoplay="true">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./imagen/apulia.jpg" class="d-block w-100 rounded-5" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./imagen/apulia1.jpg" class="d-block w-100 rounded-5" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./imagen/apulia2.jpg" class="d-block w-100 rounded-5" alt="...">
+    </div>
+  </div>
+  <div class="d-flex justify-content-between align-items-center">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div>
+      <button class="btn-icon btn-sm carousel-control-play-pause" type="button" data-bs-target="#carouselExampleAutoplaying" aria-label="Pause" data-bs-pause-label="Pause" data-bs-play-label="Play">
+        <span class="carousel-icon-pause" aria-hidden="true"></span>
+        <span class="carousel-icon-play" aria-hidden="true"></span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<section id="video">
+
+  <div class="camara">
+
+      <img src="./imagen/camara.jpg" alt="Cámara">
+
+      <div class="pantalla">
+
+
+
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/iIA-AqJvl2c?si=Dlg6ftzph2gdgKl1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<br>
+<br>
+<br>
+<br>
+</div>
+
+</div>
+
+
+</section>
+
+
+
+<div class="receta">
+
+<div class="columna-izquierda">
+
+
+
+<section class="ingredientes"id="ingredientes">
+
+
+
+<h2>Ingredientes</h2>
+<br>
+<ul>
+  <li>sal kosher </li>
+  <li>1 libra de rigatoni mezze </li>
+  <li>3 cucharadas de aceite de oliva virgen extra, divididas, más un poco más para rociar. </li>
+  <li>450 g de salchicha italiana dulce </li>
+  <li>1 libra de floretes de brócoli, cortados en trozos pequeños. </li>
+  <li>1 chalota mediana, finamente picada </li>
+  <li>8 dientes de ajo, finamente picados</li>
+  <li>1 taza de crema espesa</li>
+  <li>1 cucharada de estragón fresco picado (opciona)</li>
+  <li>1 cucharada de ralladura de limón finamente rallada </li>
+  <li>1 cucharada de albahaca fresca finamente picada </li>
+  <li>3 oz. de queso Pecorino Romano, finamente rallado (aproximadamente 1 1/2 taza ) . </li>
+  <li>8 onzas de burrata, partida en tercios. </li>
+  <li>Pimienta negra recién molida </li>
+</ul>
+
+<div class="iconos">
+
+              <img src="./imagen/ajo.webp">
+      <img src="./imagen/brocoli.webp">
+      <img src="./imagen/burrata.webp">
+<img src="./imagen/aceite.webp">
+<img src="./imagen/albahaca.webp">
+
+</div>
+
+</section>
+
+<section class="conservacion" id="conservación">
+
+
+<h1 class="centro">Conservación</h1>
+<p>Guarde la pasta en un recipiente hermético en el refrigerador hasta por 3 días. Caliéntela lentamente a fuego medio, agregando un poco más de crema si es necesario para evitar que se pegue. </p>
+<br>
+<br>
+</section>
+</div>
+
+<section class="preparacion" id="preparación">
+
+
+<h2>Preparación</h2>
+<ol>
+  <li>En una olla grande con agua hirviendo con sal, cueza la pasta, revolviendo ocasionalmente, hasta que esté muy al dente, de 6 a 8 minutos (no estará completamente cocida). Reserve aproximadamente 2 tazas del agua de cocción.</li>
+<li>Mientras tanto, en una sartén grande a fuego medio, calienta 1 cucharada de aceite. Cocina la salchicha, desmenuzándola en trozos grandes, hasta que esté dorada y crujiente, de 8 a 10 minutos. Con una espumadera, pásala a un plato.</li>
+<li>En la misma sartén, a fuego medio, calienta 1 cucharada de aceite. Agrega el brócoli y sazona con 1 cucharadita de sal. Cocina, sin remover demasiado y bajando el fuego a medio-bajo si la sartén se calienta en exceso, hasta que un lado esté caramelizado y los ramilletes estén tiernos pero ligeramente crujientes, de 6 a 8 minutos. Sirve en un plato con la salchicha.</li>
+<li>En la misma sartén, a fuego medio-bajo, calienta 1 cucharada de aceite. Agrega la chalota y el ajo y cocina, revolviendo con frecuencia, hasta que la chalota esté transparente y el ajo desprenda su aroma, aproximadamente 5 minutos. Agrega la crema, el estragón (si lo usas), la ralladura de limón, la albahaca, la pasta y 1 taza de agua de cocción; sazona con 1 cucharadita de sal. Sube el fuego a medio, deja que hierva a fuego lento y cocina, revolviendo y agregando más agua de cocción si es necesario, hasta que la pasta esté al dente, de 5 a 6 minutos más.</li>
+<li>Retirar del fuego e incorporar el queso Pecorino Romano, la salchicha y el brócoli. Cubrir con burrata. Rociar con aceite y sazonar con pimienta.</li>
+</ol>
+<br>
+
+<div class="horno">
+
+           <img src="./imagen/horno.webp">
+
+           <div class="fuego">🔥🔥🔥</div>
+
+       </div>
+
+
+</section>
+
+</div>
+
+
+
+
+
+<section id="recetas">
+
+
+
+<h1 class="centro">Recetas Similares</h1>
+
+
+
+
+
+<div class="contenedor-recetas">
+
+
+
+<div class="tarjeta">
+
+
+<h2 class="similar1">Pizza Mediterránea</h2>
+<img class="similar" src="./imagen/pizza.avif" alt="">
+
+<a class="boton-receta" href="https://www.delish.com/cooking/recipe-ideas/a60130623/mediterranean-pizza-recipe/"><button class="brecetas" type="button" name="button">Ver más</button></a>
+</div>
+<div class="tarjeta">
+
+<h2 class="similar1">Tallarines con beicon y champiñones</h2>
+
+<img class="similar" src="./imagen/tallarines.avif" alt="">
+<a class="boton-receta"  href="https://www.delish.com/cooking/recipe-ideas/a38917277/tagliatelle-recipe/"><button class="brecetas" type="button" name="button">Ver más</button></a>
+</div>
+<div class="tarjeta">
+
+
+<h2 class="similar1">Pollo Alfredo</h2>
+
+<img class="similar"  src="./imagen/alfredo.avif" alt="">
+<a class="boton-receta" href="https://www.delish.com/cooking/recipe-ideas/a53695/one-pot-chicken-alfredo-recipe/"><button class="brecetas" type="button" name="button">Ver más</button></a>
+</div>
+<div class="tarjeta">
+
+
+<h2 class="similar1">Focaccia de desayuno</h2>
+<img class="similar"src="./imagen/foccacia.avif" alt="">
+
+<a class="boton-receta" href="https://www.delish.com/cooking/recipe-ideas/a64322542/breakfast-focaccia-recipe/"><button class="brecetas" type="button" name="button">Ver más</button></a>
+</div>
+
+
+</div>
+</section>
+
+</main>
+
+<footer id="contacto">
+
+
+
+<img class="logo"src="./imagen/logo.png" alt="">
+
+<div class="sociales">
+<a href="https://www.facebook.com/"><img class="redes" src="./imagen/facebook.png" alt=""></a>
+<a href="https://www.instagram.com/"><img class="redes" src="./imagen/ig.png" alt=""></a>
+<a href="https://www.youtube.com/"><img class="redes1" src="./imagen/yt.png" alt=""></a>
+
+</div>
+
+<a target="_blank" href="contactos.html"><button class="boton-footer"type="button" name="button">+ Contactos</button></a>
+
+
+
+<iframe class="mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1541521.488367449!2d16.7272389!3d41.00809725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1336e42b8db993dd%3A0x396fba70f8247c8f!2sApulia%2C%20Italia!5e0!3m2!1ses-419!2sar!4v1790703534384!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+<p class="saludo"> Hecho por Mia Valentina Da Costa</p>
+
+<button class="boton-footer" onclick="bienvenida()">Info del Usuario</button>
+
+</footer>
+
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+<script src="./js/script.js">
+
+</script>
+
+  </body>
+</html>

@@ -1,0 +1,337 @@
+
+/* =================================
+   ESTILOS GENERALES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-image: url("../imagen/fondoso2.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: #3b2116;
+}
+
+
+/* =================================
+   ENCABEZADO
+================================= */
+
+.encabezado {
+    background-color: #bd5d5d;
+    text-align: center;
+    padding: 30px 15px;
+    border-bottom: 5px solid #790900;
+    position: relative;
+}
+
+.encabezado h1 {
+    color: #260f0c;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.encabezado p {
+    color: #4b1710;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Bandera italiana */
+
+.bandera {
+    width: 75px;
+    height: 8px;
+    margin: 15px auto 0;
+    background: linear-gradient(
+        to right,
+        #009246 33.33%,
+        white 33.33%,
+        white 66.66%,
+        #ce2b37 66.66%
+    );
+    border-radius: 5px;
+}
+
+
+/* =================================
+   CONTENEDOR PRINCIPAL
+================================= */
+
+.contenedor {
+    background-color: #f1dfbb;
+    width: 85%;
+    max-width: 850px;
+    margin: 55px auto;
+    padding: 40px;
+    border: 4px solid #8b5e34;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =================================
+   ETIQUETA
+================================= */
+
+.etiqueta {
+    display: inline-block;
+    background-color: #8b5e34;
+    color: #fff0d5;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+
+/* =================================
+   TÍTULOS Y DESCRIPCIÓN
+================================= */
+
+.contenedor h2 {
+    color: #760900;
+    font-size: 34px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    text-decoration-color: #bd8b4e;
+    text-underline-offset: 7px;
+}
+
+.descripcion {
+    color: #492b1c;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+
+/* =================================
+   REDES SOCIALES
+================================= */
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 35px 0;
+}
+
+.red-social {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 155px;
+    min-height: 155px;
+    padding: 18px;
+    background-color: #fff0d5;
+    border: 2px solid #bd9251;
+    border-radius: 18px;
+    text-decoration: none;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 9px rgba(0, 0, 0, 0.15);
+}
+
+.red-social img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.red-social span {
+    color: #760900;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.red-social:hover {
+    transform: translateY(-8px);
+    background-color: #f5d9a5;
+    border-color: #760900;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =================================
+   AGRADECIMIENTO
+================================= */
+
+.agradecimiento {
+    background-color: #7c160d;
+    border: 2px solid #d6a83e;
+    border-radius: 16px;
+    padding: 22px;
+    margin-top: 35px;
+}
+
+.agradecimiento h3 {
+    color: #f5d47b;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.agradecimiento p {
+    color: #fff0d5;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   BOTÓN VOLVER AL INICIO
+================================= */
+
+.volver-contenedor {
+    margin-top: 30px;
+}
+
+.volver-inicio {
+    display: inline-block;
+    background: linear-gradient(145deg, #8b0000, #5c0000);
+    color: #ffdf70;
+    border: 2px solid #d6a83e;
+    border-radius: 13px;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+    transition: 0.3s ease;
+}
+
+.volver-inicio:hover {
+    background: #d6a83e;
+    color: #650000;
+    transform: translateY(-4px);
+    box-shadow: 0 7px 13px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =================================
+   PIE DE PÁGINA
+================================= */
+
+.pie {
+    background-color: #760900;
+    border-top: 4px solid #d6a83e;
+    text-align: center;
+    padding: 22px;
+}
+
+.pie p {
+    color: #f5d47b;
+    font-size: 15px;
+    margin: 7px;
+}
+
+
+/* =================================
+   TABLETS
+================================= */
+
+@media (max-width: 768px) {
+
+    .encabezado h1 {
+        font-size: 30px;
+    }
+
+    .contenedor {
+        width: 90%;
+        padding: 30px 20px;
+    }
+
+    .contenedor h2 {
+        font-size: 29px;
+    }
+
+    .redes-sociales {
+        gap: 15px;
+    }
+
+    .red-social {
+        width: 135px;
+        min-height: 140px;
+    }
+
+}
+
+
+/* =================================
+   CELULARES
+================================= */
+
+@media (max-width: 480px) {
+
+    .encabezado {
+        padding: 25px 10px;
+    }
+
+    .encabezado h1 {
+        font-size: 25px;
+    }
+
+    .encabezado p {
+        font-size: 14px;
+    }
+
+    .contenedor {
+        width: 94%;
+        margin: 30px auto;
+        padding: 25px 15px;
+    }
+
+    .contenedor h2 {
+        font-size: 25px;
+    }
+
+    .descripcion {
+        font-size: 15px;
+    }
+
+    .redes-sociales {
+        gap: 12px;
+    }
+
+    .red-social {
+        width: 115px;
+        min-height: 125px;
+        padding: 12px;
+    }
+
+    .red-social img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .red-social span {
+        font-size: 14px;
+    }
+
+    .agradecimiento h3 {
+        font-size: 19px;
+    }
+
+    .agradecimiento p {
+        font-size: 14px;
+    }
+
+    .volver-inicio {
+        font-size: 15px;
+        padding: 13px 22px;
+    }
+
+}
